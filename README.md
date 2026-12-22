@@ -4,8 +4,6 @@
 
 Nauiter Master designs AI workflows and turns them into working products, from strategy and prompt engineering to interface and automation.
 
-**PT-BR:** Estratégia de IA, arte digital e automação, do conceito ao produto no ar.
-
 ## Selected work
 
 | Project | What it is | Code |
