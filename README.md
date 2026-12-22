@@ -1,16 +1,31 @@
-## Hi there 👋
+# Nauiter Master
 
-<!--
-**nauiter/nauiter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Strategist, Digital Artist & Automation**
 
-Here are some ideas to get you started:
+Nauiter Master designs AI workflows and turns them into working products, from strategy and prompt engineering to interface and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🇧🇷 Estratégia de IA, arte digital e automação, do conceito ao produto no ar.
+
+## Selected work
+
+| Project | What it is | Code |
+|---|---|---|
+| [Nauiter Master](https://nauitermaster.com) | Bilingual portfolio with an AI assistant | [Repository](https://github.com/nauiter/nauitermaster) |
+| [O Verme Passeia](https://overmepasseia.com.br) | Bilingual editorial portal and video essay channel | [Repository](https://github.com/nauiter/verme-passeia-portal) |
+| [Windows Process Bridge](https://github.com/nauiter/win-process-bridge-mcp) | MCP server that connects AI assistants to Windows | [Repository](https://github.com/nauiter/win-process-bridge-mcp) |
+| [Avalia Macapá](https://avaliamacapa.com.br) | Local reviews platform for Macapá, Brazil | Private |
+| [Nyet Future](https://nyetfuture.com) | AI-assisted dark music project | Private |
+| [Chaos Oracle](https://oraculodocaos.com.br) | Decision oracle with Pix payments | Private |
+| [QA Master](https://audit-ace-77.lovable.app) | Browser-based quality audit tool | Private |
+
+## Stack
+
+TypeScript · React · Tailwind CSS · Supabase · Python (tooling)
+
+## About
+
+Nauiter Master works where strategy, art and automation meet. Every Nauiter Master project follows the same path: clear problem, AI workflow, shipped product.
+
+[nauitermaster.com](https://nauitermaster.com) · [LinkedIn](https://www.linkedin.com/in/nauiter-master-678a71144)
+
+© Nauiter Master
