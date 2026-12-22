@@ -30,3 +30,5 @@ Nauiter Master works where strategy, art and automation meet. Every Nauiter Mast
 [nauitermaster.com](https://nauitermaster.com) · [LinkedIn](https://www.linkedin.com/in/nauiter-master-678a71144)
 
 © Nauiter Master
+
+*Sic Mundus Creatus Est*
